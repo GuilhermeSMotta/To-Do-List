@@ -9,9 +9,7 @@ export default function TodoItem({ todo, toggleTodo }: TodoItemProps) {
   return (
     <li
       onClick={() => toggleTodo(todo.id)}
-      className={`cursor-pointer p-2 border rounded ${
-        todo.completed ? "line-through text-gray-500 bg-gray-100" : ""
-      }`}
+      className={todo.completed ? "completed" : ""}
     >
       {todo.text}
     </li>
